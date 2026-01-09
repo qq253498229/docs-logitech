@@ -1,0 +1,39 @@
+= SetBacklightColor
+
+The *SetBacklightColor()* function is used to set the custom backlight color of the device (if the
+device supports custom backlighting).
+
+[source,lua]
+----
+SetBacklightColor(red, green, blue, [family])
+----
+
+== 参数
+red:: Red intensity (0 – 255)
+green:: Green intensity (0 – 255)
+blue:: Blue intensity (0 – 255)
+family:: Optional family name of device if you want to distinguish between multiple
+attached devices. Default is “kb”.
+
+|===
+|Family |Devices
+|“kb” |Keyboard devices (G15, G11, G19, etc)
+|“lhc” |Left handed controllers (G13, etc)
+|===
+
+== 返回值
+nil
+
+== 说明
+None.
+
+== 示例
+
+[source,lua]
+----
+-- Set the backlight to red
+SetBacklightColor(255, 0, 0);
+
+-- Set the backlight color for all left handed controllers to blue
+SetBacklightColor(0, 0, 255, “lhc”);
+----

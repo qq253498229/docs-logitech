@@ -1,0 +1,12 @@
+site:
+  title: 罗技 G系列 Lua API 概述及指南 v8.45
+  start_page: docs-logitech::index.adoc
+content:
+  sources:
+    - url: .
+      branches: HEAD
+ui:
+  bundle:
+    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
+    snapshot: true
+  supplemental_files: ./ui-bundle

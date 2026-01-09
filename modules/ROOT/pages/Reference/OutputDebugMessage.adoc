@@ -1,0 +1,30 @@
+= OutputDebugMessage
+
+*OutputDebugMessage()* will send log messages to the Windows debugger.
+
+[source,lua]
+----
+OutputDebugMessage( ... );
+----
+
+== 参数
+Message:: Printf style, formatted string containing the message.
+
+== 返回值
+nil
+
+== 说明
+
+Mirror of string.format().
+
+You must manually insert a carriage return "\n" to denote end of line.
+
+Use tools like Dbg View for viewing these messages.
+
+== 示例
+[source,lua]
+----
+-- Send out "Hello World"
+
+OutputDebugMessage("Hello World %d\n", 2007)
+----

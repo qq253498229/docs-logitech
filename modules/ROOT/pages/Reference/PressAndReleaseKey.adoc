@@ -1,0 +1,41 @@
+= PressAndReleaseKey
+
+The *PressAndReleaseKey()* function is used to simulate a keyboard key press followed by a
+release. NOTE: Calling *IsModifierPressed* or *IsKeyLockOn* immediately afterwards for a
+simulated modifier or lock key will likely return the previous state. It will take a few milliseconds
+for the operation to complete.
+
+[source,lua]
+----
+ReleaseKey( scancode [,scancode] );
+ReleaseKey( keyname [,keyname] );
+----
+
+== 参数
+
+scancode:: Specifies the numerical scancode of the key to be pressed.
+keyname:: Specifies the predefined keyname of the key to be pressed.
+
+== 返回值
+nil
+
+== 说明
+
+If multiple keys are provided as arguments, all keys will be simulated with a press and a
+release.
+
+For scancode and keyname values, refer to Appendix A.
+
+== 示例
+
+[source,lua]
+----
+-- Simulate "a" pressed and released using the scancode
+PressAndReleaseKey(30)
+
+-- Simulate "a" pressed and released using the keyname
+PressAndReleaseKey("a")
+
+-- Simulate "a" and "b" being pressed and released
+PressAndReleaseKey("a", "b")
+----

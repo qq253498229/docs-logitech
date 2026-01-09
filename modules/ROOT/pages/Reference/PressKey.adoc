@@ -1,0 +1,41 @@
+= PressKey
+
+The *PressKey()* function is used to simulate a keyboard key press. NOTE: Calling
+*IsModifierPressed* or *IsKeyLockOn* immediately afterwards for a simulated modifier or lock
+key will likely return the previous state. It will take a few milliseconds for the operation to
+complete.
+
+[source,lua]
+----
+PressKey( scancode [,scancode] );
+PressKey( keyname [,keyname] );
+----
+
+== 参数
+
+scancode:: Specifies the numerical scancode of the key to be pressed.
+keyname:: Specifies the predefined keyname of the key to be pressed.
+
+== 返回值
+
+nil
+
+== 说明
+
+If multiple keys are provided as arguments, all keys will be simulated with a press.
+
+For scancode and keyname values, refer to Appendix A.
+
+== 示例
+
+[source,lua]
+----
+-- Simulate "a" pressed using the scancode
+PressKey(30)
+
+-- Simulate "a" pressed using the keyname
+PressKey("a")
+
+-- Simulate "a" and "b" being pressed
+PressKey("a", "b")
+----

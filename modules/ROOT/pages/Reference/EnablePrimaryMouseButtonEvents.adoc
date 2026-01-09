@@ -1,0 +1,29 @@
+= EnablePrimaryMouseButtonEvents
+
+*EnablePrimaryMouseButtonEvents()* enables event reporting for mouse button 1.
+
+[source,lua]
+----
+EnablePrimaryMouseButtonEvents(enable);
+----
+
+== 参数
+enable:: 1 or true to enable event reporting for mouse button 1
++
+0 or false to disable event reporting for mouse button 1
+
+== 返回值
+nil
+
+== 说明
+The primary mouse button is not reported by default for performance issues.
+
+== 示例
+[source,lua]
+----
+-- Enable event reporting for mouse button 1
+EnablePrimaryMouseButtonEvents(true);
+
+-- Disable event reporting for mouse button 1
+EnablePrimaryMouseButtonEvents(false);
+----

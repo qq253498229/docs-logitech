@@ -1,0 +1,33 @@
+= GetDate
+
+Use *GetDate()* to retrieve the formatted date
+
+[source,lua]
+----
+date GetDate ([format [, time]])
+----
+
+== 参数
+
+format:: Optional date format string.
+time:: Optional time table.
+
+== 返回值
+
+date:: A string or a table containing the user's machine's current date and time (or the
+time represented by time), formatted according to the given string format. If one wishes
+to supply your own format string, then it uses the same rules as strftime(). The special
+string *t tells the date() function to return a table.
+
+== 说明
+
+Mirror of os.date().
+
+== 示例
+
+[source,lua]
+----
+-- Display the current date/time
+
+OutputLogMessage("Today’s date/time is: %s\n", GetDate())
+----

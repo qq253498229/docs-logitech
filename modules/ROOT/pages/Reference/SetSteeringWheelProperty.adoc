@@ -1,0 +1,49 @@
+= SetSteeringWheelProperty
+
+*SetSteeringWheelProperty()* sets a steering wheel property.
+
+[source,lua]
+----
+SetSteeringWheelProperty(device, property, value);
+----
+
+== 参数
+device::
+
+|===
+|Device |Description
+|“G29” |Logitech G29 Steering Wheel
+|“G920” |Logitech G920 Steering Wheel
+|===
+
+property::
+
+|===
+|Property |Description
+|“operatingRange” |Operating range of wheel from 40 to 900. Default
+is 900.
+|“combinedPedals” |Combines the brake and accelerator into a single
+axis. The accelerator is on the + axis, and the
+brake is on the – axis. Default is false.
+|“defaultCenteringSpring” |Plays a persistent spring on top of any game
+forces. Default is false.
+|“defaultCenteringSpringStrength” |Sets the strength of the default centering spring
+from 0-100.
+|===
+
+
+== 返回值
+nil
+
+== 说明
+Changing the value does not affect the
+
+== 示例
+[source,lua]
+----
+-- Set the operating range to 200 degrees for the G29
+SetSteeringWheelProperty(“G29”, “operatingRange”, 200);
+
+-- Enable combined pedals on the G920
+SetSteeringWheelProperty(“G920”, “combinedPedals”, true);
+----

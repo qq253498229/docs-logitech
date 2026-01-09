@@ -1,0 +1,28 @@
+= ClearLog
+
+The *ClearLog()* function clears the output window of the script editor.
+
+[source,lua]
+----
+ClearLog()
+----
+
+== 参数
+None.
+
+== 返回值
+nil
+
+== 说明
+None.
+
+== 示例
+
+[source,lua]
+----
+-- Clear the script editor log
+
+OutputLogMessage("This message will self destruct in 2 seconds\n")
+Sleep(2000)
+ClearLog()
+----

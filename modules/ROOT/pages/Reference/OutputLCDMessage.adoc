@@ -1,0 +1,28 @@
+= OutputLCDMessage
+
+The *OutputLCDMessage()* function is used to add a line of text on to the LCD.
+
+[source,lua]
+----
+OutputLCDMessage( text [,timeout] )
+----
+
+== 参数
+text:: String to display
+timeout:: Timeout in milliseconds, after which the message will disappear
+
+== 返回值
+nil
+
+== 说明
+Up to 4 lines of text can be displayed at once. The default timeout is 1 second.
+
+== 示例
+[source,lua]
+----
+-- Display some text with default timeout
+OutputLCDMessage("Hello world")
+
+-- Display some text for 2 seconds
+OutputLCDMessage("Hello world", 2000)
+----

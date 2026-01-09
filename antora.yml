@@ -1,0 +1,9 @@
+name: docs-logitech
+title: 罗技鼠标宏文档
+version: 'v8.45'
+start_page: ROOT:index.adoc
+nav:
+  - modules/ROOT/nav.adoc
+asciidoc:
+  attributes:
+    page-toctitle: 目录

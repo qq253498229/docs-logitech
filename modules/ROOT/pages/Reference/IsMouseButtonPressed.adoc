@@ -1,0 +1,48 @@
+= IsMouseButtonPressed
+
+The *IsMouseButtonPressed()* function is used to determine if a particular mouse button is
+currently in a pressed state.
+
+[source,lua]
+----
+boolean IsMouseButtonPressed( button )
+----
+
+== 参数
+
+button:: Button identifier. Use the following table:
+
+|===
+|Button value |Location
+|1 |Left Mouse Button
+|2 |Middle Mouse Button
+|3 |Right Mouse Button
+|4 |X1 Mouse Button
+|5 |X2 Mouse Button
+|===
+
+== 返回值
+
+True if the button is currently pressed, false otherwise.
+
+== 说明
+
+None
+
+== 示例
+
+[source,lua]
+----
+-- Press a mouse button
+PressMouseButton(1)
+
+if IsMouseButtonPressed(1) then
+    OutputLogMessage("Left mouse button is pressed.\n");
+end
+
+-- Release the button so it is no longer pressed
+ReleaseMouseButton(1)
+
+if not IsMouseButtonPressed(1) then
+    OutputLogMessage("Left mouse button is not pressed.\n");
+----

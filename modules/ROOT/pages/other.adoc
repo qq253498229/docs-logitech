@@ -1,0 +1,6 @@
+= 其它
+
+官方文档地址: https://douile.github.io/logitech-toggle-keys/APIDocs.pdf
+
+翻译参考: https://github.com/F-Light/PUBG-Logitech-Mouse
+

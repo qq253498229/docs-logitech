@@ -1,0 +1,29 @@
+= GetRunningTime
+
+*GetRunningTime()* returns the total number of milliseconds elapsed since the script has been
+running.
+
+[source,lua]
+----
+elapsed GetRunningTime();
+----
+
+== 参数
+None
+
+== 返回值
+
+elapsed:: Integer value containing the elapsed time in milliseconds.
+
+== 说明
+You can use this to calculate timing in your script.
+
+== 示例
+
+[source,lua]
+----
+-- Display the script running time
+
+OutputLogMessage("This script has been running for: %d ms",
+GetRunningTime())
+----

@@ -1,0 +1,32 @@
+= MoveMouseWheel
+
+The *MoveMouseWheel()* function is used to simulate mouse wheel movement.
+
+[source,lua]
+----
+MoveMouseWheel( click )
+----
+
+== 参数
+
+click:: Number of mouse wheel clicks.
+
+== 返回值
+nil
+
+== 说明
+
+Positive values denote wheel movement upwards (away from user).
+
+Negative values denote wheel movement downwards (towards user).
+
+== 示例
+
+[source,lua]
+----
+-- Simulate mouse wheel 3 clicks up
+MoveMouseWheel(3)
+
+-- Simulate mouse wheel 1 click down
+MoveMouseWheel(-1)
+----

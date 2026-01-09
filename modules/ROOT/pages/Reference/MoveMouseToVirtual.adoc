@@ -1,0 +1,37 @@
+= MoveMouseToVirtual
+
+The *MoveMouseToVirtual()* function is used to move the mouse cursor to an absolute position
+on a multi-monitor screen layout. NOTE: Calling *GetMousePosition* immediately afterwards,
+will likely return the previous state. It will take a few milliseconds for the operation to complete.
+
+[source,lua]
+----
+MoveMouseToVirtual( x, y, )
+----
+
+== 参数
+
+x:: Normalized X coordinate between 0 (farthest left) and 65535 (farthest right)
+Y:: Normalized y coordinate between 0 (farthest top) and 65535 (farthest bottom)
+
+== 返回值
+
+nil
+
+== 说明
+
+If multiple monitors are present, use MoveMouseToVirtual.
+
+== 示例
+
+[source,lua]
+----
+-- Move mouse to upper, left corner of virtual desktop
+MoveMouseToVirtual(0, 0)
+
+-- Move mouse to center of virtual desktop
+MoveMouseToVirtual (32767, 32767)
+
+-- Move mouse to lower, right corner of virtual desktop
+MoveMouseToVirtual (65535, 65535)
+----

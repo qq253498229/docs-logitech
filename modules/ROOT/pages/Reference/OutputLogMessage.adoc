@@ -1,0 +1,30 @@
+= OutputLogMessage
+
+*OutputLogMessage()* will send log messages into the script editor.
+
+[source,lua]
+----
+OutputLogMessage( ... );
+----
+
+== 参数
+
+message:: Printf style, formatted string containing the message.
+
+== 返回值
+nil
+
+== 说明
+
+Mirror of string.format().
+
+You must manually insert a carriage return "\n" to denote end of line.
+
+== 示例
+
+[source,lua]
+----
+-- Send out "Hello World"
+
+OutputLogMessage("Hello World %d\n", 2007)
+----

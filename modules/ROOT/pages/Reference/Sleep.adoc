@@ -1,0 +1,34 @@
+= Sleep
+
+*Sleep()* will cause the script to pause for the desired amount of time.
+
+[source,lua]
+----
+Sleep( timeout );
+----
+
+== 参数
+
+timeout:: Total time to sleep in milliseconds.
+
+== 返回值
+nil
+
+== 说明
+
+Scripting runs on separate thread than the main Profiler, so pausing the script will not
+affect it.
+
+You can use this function to simulate delays.
+
+Deactivation of the profiler will wait 1 second for the script to finish, after which the
+script will be forcefully aborted. Take precaution if using a long timeout.
+
+== 示例
+
+[source,lua]
+----
+-- Sleeping for 20 milliseconds
+
+Sleep(20)
+----

@@ -1,0 +1,25 @@
+= ClearLCD
+
+The *ClearLCD()* function clears the script display on the LCD.
+
+[source,lua]
+----
+ClearLCD( )
+----
+
+== 参数
+none
+
+== 返回值
+nil
+
+== 说明
+
+== 示例
+[source,lua]
+----
+-- Clear the LCD and then display 2 lines of text
+ClearLCD ()
+OutputLCDMessage("Hello world1")
+OutputLCDMessage("Hello world2")
+----

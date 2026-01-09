@@ -1,0 +1,35 @@
+= IsKeyLockOn
+
+The *IsKeyLockOn()* function used to determine if a particular lock button is currently in an
+enabled state .
+
+[source,lua]
+----
+IsKeyLockOn( key )
+----
+
+== 参数
+key:: key name. Use the following table:
+
+|===
+|Key name |Location
+|"scrolllock" |Scroll Lock
+|"capslock" |Caps Lock
+|"numlock" |Number Lock
+|===
+
+== 返回值
+True if the lock is currently enabled, false otherwise.
+
+== 说明
+None.
+
+== 示例
+
+[source,lua]
+----
+-- Check if the numlock is on and turn it off if it is
+if ( IsKeyLockOn("numlock" ) then
+    PressAndReleaseKey("numlock");
+end
+----

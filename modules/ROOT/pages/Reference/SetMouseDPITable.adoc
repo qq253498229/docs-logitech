@@ -1,0 +1,36 @@
+= SetMouseDPITable
+
+*SetMouseDPITable()* sets the current DPI table for a supported gaming mouse
+
+[source,lua]
+----
+SetMouseDPITable({value1, value2, value3}, [index]);
+----
+
+== 参数
+
+DPI Array:: Array of DPI values
+DPI Index:: Optional 1-Based index to DPI to apply as the current DPI.
+
+== 返回值
+nil
+
+== 说明
+
+If the index is not specified, the first entry is used as the current DPI
+
+A maximum of 16 entries are allowed.
+
+Activating a profile with per-profile DPI settings will override any previously applied DPI.
+
+== 示例
+
+[source,lua]
+----
+-- Set our DPI values to {500, 1000, 1500, 2000, 2500}
+-- By default, 500 DPI will be set as the current DPI
+SetMouseDPITable({500, 1000, 1500, 2000, 2500})
+
+-- Set our DPI values to {500, 2500} and set the second value as the current DPI
+SetMouseDPITable({500, 2500}, 2)
+----

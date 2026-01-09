@@ -1,0 +1,16 @@
+= 罗技 G系列 Lua API 概述及指南 v8.45
+
+[discrete]
+== 概述
+
+image::luaa.gif[]
+
+The G-series Lua API is a set of functions using the Lua programming language and provides
+advanced scripting functionality for the G-series line of gaming keyboards.
+
+This document assumes a working knowledge of the Lua programming language. Further
+information can be obtained from www.lua.org.
+
+Every G-series Profile has a default Lua script bound to it which can be edited and customized.
+The script is invoked using an event handler, OnEvent. Users may examine the various events
+exposed in this handler to perform their desired actions.

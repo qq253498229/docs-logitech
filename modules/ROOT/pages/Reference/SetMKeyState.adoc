@@ -1,0 +1,40 @@
+= SetMKeyState
+
+*SetMKeyState()* sets the current state of the M keys. NOTE: Calling *GetMKeyState*
+immediately afterwards, will likely return the previous state. Use the OnEvent handler to
+determine when the operation has completed.
+
+[source,lua]
+----
+mkey SetMKeyState(mkey, [family]);
+----
+
+== 参数
+
+mkey:: 1 = M1, 2 = M2, 3 = M3
+family:: Optional family name of device if you want to distinguish between multiple
+attached devices. Default is “kb”.
+
+|===
+|Family |Devices
+|“kb” |Keyboard devices (G15, G11, G19, etc)
+|“lhc” |Left handed controllers (G13, etc)
+|===
+
+== 返回值
+None
+
+== 说明
+
+== 示例
+
+[source,lua]
+----
+-- Set the current M Key state to M1 when G1 is pressed
+
+function OnEvent(event, arg)
+    if (event == "G_PRESSED" and arg == 1) then
+        SetMkeyState(1);
+    end
+end
+----

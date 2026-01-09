@@ -1,0 +1,100 @@
+= G13 Programming
+
+The G13 game panel has an analog joystick that can have a mouse function assigned to it. The
+speed of the mouse can be adjusted through either the profiler options panel in the settings
+window, or through the Lua scripting language. The following are the new Lua functions for
+mouse speed control:
+
+== SetMouseSpeed ()
+
+=== 参数
+
+New mouse speed:: Absolute mouse speed 32 to 255.
+
+=== 返回值
+nil
+
+=== 说明
+none
+
+=== 示例
+
+[source,lua]
+----
+-- Set Mouse speed to 128
+
+SetMouseSpeed(128);
+----
+
+== GetMouseSpeed()
+
+=== 参数
+
+Current mouse speed:: Absolute mouse speed 32 to 255.
+
+=== 返回值
+Current emulated mouse speed.
+
+=== 说明
+none
+
+=== 示例
+
+[source,lua]
+----
+-- Get Mouse speed
+
+OutputLogMessage("The Mouse Speeed is: %d\n”, GetMouseSpeed());
+----
+
+== IncrementMouseSpeed()
+
+=== 参数
+Mouse speed increment
+
+=== 返回值
+nil
+
+=== 说明
+Resultant mouse speed will be clamped to a maximum of 255
+
+=== 示例
+[source,lua]
+----
+-- Increase Mouse speed by 10");
+
+IncrementMouseSpeed(10);
+----
+
+== DecrementMouseSpeed()
+
+=== 参数
+
+Mouse speed decrement
+
+=== 返回值
+nil
+
+=== 说明
+Resultant mouse speed will be clamped to a minimum of 32
+
+=== 示例
+[source,lua]
+----
+-- Decrease Mouse speed by 10
+
+DecrementMouseSpeed(10);
+----
+
+The G13 mouse functionality does not support any native buttons, e.g. left button, center button,
+etc. Mouse buttons must be programmed via Lua. Here is an example of generic Lua code to
+effect mouse button operation:
+
+[source,lua]
+----
+if event=="G_PRESSED" and arg==x then
+    PressMouseButton( y );
+end
+if event=="G_RELEASED" and arg==x then
+    ReleaseMouseButton( y );
+----

@@ -1,0 +1,47 @@
+= IsModifierPressed
+
+The *IsModifierPressed()* function is used to determine if a particular modifier key is currently
+in a pressed state.
+
+[source,lua]
+----
+boolean IsModifierPressed ( keyname );
+----
+
+== 参数
+
+keyname:: Specifies the predefined keyname of the modifier key to be pressed. The name
+must be one of the following:
+
+|===
+|Modifier |Description
+|"lalt", "ralt", "alt" |Left, right, or either Alt key
+|"lshift", "rshift", "shift" |Left, right, or either Shift key
+|"lctrl", "rctrl", "ctrl" |Left, right, or either Ctrl key
+|===
+
+== 返回值
+
+True if the modifier key is currently pressed, false otherwise.
+
+== 说明
+None.
+
+== 示例
+
+[source,lua]
+----
+-- Press a specific modifier
+PressKey("lshift")
+
+if IsModifierPressed("shift") then
+    OutputLogMessage("shift is pressed.\n");
+end
+
+-- Release the key so it is no longer pressed
+ReleaseKey("lshift")
+
+if not IsModifierPressed("shift") then
+    OutputLogMessage("shift is not pressed.\n");
+end
+----

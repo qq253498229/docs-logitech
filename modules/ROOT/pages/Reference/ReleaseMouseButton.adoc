@@ -1,0 +1,37 @@
+= ReleaseMouseButton
+
+The *ReleaseMouseButton()* function is used to simulate a mouse button release.
+
+[source,lua]
+----
+ReleaseMouseButton( button )
+----
+
+== 参数
+
+button:: Button identifier. Use the following table:
+
+|===
+|Button value |Location
+|1 |Left Mouse Button
+|2 |Middle Mouse Button
+|3 |Right Mouse Button
+|4 |X1 Mouse Button
+|5 |X2 Mouse Button
+|===
+
+== 返回值
+nil
+
+== 说明
+None
+
+== 示例
+
+[source,lua]
+----
+-- Simulate a left mouse button click (press and release)
+
+PressMouseButton(1)
+ReleaseMouseButton(1)
+----

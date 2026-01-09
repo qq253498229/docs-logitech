@@ -1,0 +1,33 @@
+= GetMKeyState
+
+*GetMKeyState()* returns the current state of the M keys.
+
+[source,lua]
+----
+mkey GetMKeyState([family]);
+----
+
+== 参数
+
+family:: Optional family name of device if you want to distinguish between multiple attached devices. Default is “kb”.
+
+|===
+|Family |Devices
+|“kb” |Keyboard devices (G15, G11, G19, etc)
+|“lhc” |Left handed controllers (G13, etc)
+|===
+
+== 返回值
+
+mkey:: 1 = M1, 2 = M2, 3 = M3
+
+== 说明
+
+== 示例
+
+[source,lua]
+----
+-- Get the current M Key state
+
+current_mkey = GetMKeyState()
+----

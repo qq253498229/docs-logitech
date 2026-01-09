@@ -1,0 +1,27 @@
+= PlayMacro
+
+The *PlayMacro()* function is used to play an existing macro.
+
+[source,lua]
+----
+PlayMacro( macroname )
+----
+
+== 参数
+macroname:: Name of existing macro belonging to the current profile.
+
+== 返回值
+nil
+
+== 说明
+If the function is called while another script macro is playing, no action is taken. In other
+words, only one script macro may be playing at any given time.
+
+If the function is called while the same script macro is playing, the macro is queued.
+
+== 示例
+[source,lua]
+----
+-- Play an existing macro
+PlayMacro("my macro");
+----

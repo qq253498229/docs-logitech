@@ -1,0 +1,29 @@
+= GetMousePosition
+
+The *GetMousePosition()* function returns the normalized coordinates of the current mouse
+cursor location.
+
+[source,lua]
+----
+x,y GetMousePosition( )
+----
+
+== 参数
+None
+
+== 返回值
+
+x:: Normalized X coordinate between 0 (farthest left) and 65535 (farthest right)
+Y:: Normalized y coordinate between 0 (farthest top) and 65535 (farthest bottom)
+
+== 说明
+
+== 示例
+
+[source,lua]
+----
+-- Get the current mouse cursor position
+x, y = GetMousePosition();
+
+OutputLogMessage("Mouse is at %d, %d\n", x, y);
+----

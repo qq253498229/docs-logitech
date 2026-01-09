@@ -1,0 +1,30 @@
+= AbortMacro
+
+The *AbortMacro()* function is used to abort any macro started from a script.
+
+[source,lua]
+----
+AbortMacro( )
+----
+
+== 参数
+None
+
+== 返回值
+nil
+
+== 说明
+
+Any keys still pressed after a call to PlayMacro will be released. Macros playing outside
+the script will continue to play.
+
+== 示例
+
+[source,lua]
+----
+-- Start a macro
+PlayMacro("my macro")
+
+-- Wait for 100ms and then abort any playing macro
+AbortMacro()
+----

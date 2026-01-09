@@ -1,0 +1,114 @@
+= OnEvent
+
+*OnEvent()* 函数作为脚本事件处理程序。你需要实现这个函数。
+
+[source,lua]
+----
+function OnEvent(event, arg [, family])
+end
+----
+
+== 参数
+
+event:: String containing the event identifier.
+arg:: Argument correlating to the appropriate identifier.
+family:: Family of device creating the hardware event. Empty if event is not hardware specific.
+Use this if you need to distinguish input from multiple devices.
+
+|===
+|Family |Devices
+
+|“kb”
+|Keyboard devices (G15, G11, G19, etc)
+
+|“lhc”
+|Left handed controllers (G13, etc)
+
+|“mouse”
+|Supported gaming mouse (G300, G400, etc)
+|===
+
+
+== 返回值
+None
+
+== 说明
+
+The following is the list of identifiers and their arguments:
+
+|===
+|Event |arg |Description
+
+|"PROFILE_ACTIVATED"
+|None
+|Profile has been activated.
+
+This is the first event seen.
+
+|"PROFILE_DEACTIVATED"
+|None
+|Profile has been deactivated.
+
+This is the last event seen.
+
+|"G_PRESSED"
+|1=G1
+
+18=G18
+
+n = Gn
+
+|G Key pressed
+
+|"G_RELEASED"
+|1=G1
+
+18=G18
+
+n = Gn
+
+|G Key released
+
+|"M_PRESSED"
+|1=M1
+
+2=M2
+
+3=M3
+
+|M Key pressed
+
+|"M_RELEASED"
+|1=M1
+
+2=M2
+
+3=M3
+
+|M Key released
+
+|“MOUSE_BUTTON_PRESSED”
+|2=Mouse Button 2
+
+3=Mouse Button 3
+
+4=Mouse Button 4
+
+…
+
+|Mouse Button Pressed
+
+NOTE: Left Mouse Button (1) is
+not reported by default. Use ‘EnablePrimaryMouseButtonEvents ’ to override this.
+
+|“MOUSE_BUTTON_RELEASED”
+|2=Mouse Button 2
+
+3=Mouse Button 3
+
+4=Mouse Button 4
+
+..
+
+|NOTE: Left Mouse Button (1) is not reported by default. Use ‘EnablePrimaryMouseButtonEvents’ to override this.
+|===
